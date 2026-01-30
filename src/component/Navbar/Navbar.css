@@ -1,0 +1,76 @@
+/* Navbar container */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 40px;
+    background-color: #ffffff;
+}
+
+/* Logo */
+.logo {
+        width: 238px;
+    cursor: pointer;
+}
+
+/* Right section */
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 66px;
+}
+
+/* Menu */
+.nav-links {
+    list-style: none;
+    display: flex;
+    position: relative;
+    top: 4px;
+    right: 79px;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #222;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    color: #c62828;
+    /* Nirmal Bang red tone */
+}
+
+/* How to start text */
+.start-text {
+    font-size: 14px;
+    font-weight: 700;
+    position: relative;
+    top: 4px;
+    right: 48px;
+    color: #444;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+/* Login button */
+.login-btn {
+    padding: 8px 18px;
+    background-color: #c0c5dd;
+    color: #46559b;
+    border: none;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.login-btn:hover {
+    background-color: #4d5fac;
+    color: white;
+}
